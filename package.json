@@ -1,0 +1,18 @@
+{
+  "name": "cardio-risk-scanner-simulador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cardio Risk Scanner Simulador - Dashboard (Vite + React)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
